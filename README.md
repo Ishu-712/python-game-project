@@ -22,5 +22,10 @@ A collection of 2 Python games with an interactive menu.
 - Python 3
 - Random module
 
+## What I Improved
+- Moved 30 quiz questions into a JSON file, separating data from logic
+- Questions are shuffled within each category
+- Fixed a bug where the 7th guess was never counted
+
 ## Made By
 Isha Rani — CSE, MUJ Jaipur (2025-29)

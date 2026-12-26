@@ -1,0 +1,236 @@
+{
+  "General Knowledge": [
+    {
+      "question": "Which is the largest ocean in the world?",
+      "accepted": [
+        "pacific"
+      ],
+      "display": "Pacific"
+    },
+    {
+      "question": "Which country has the most population in the world?",
+      "accepted": [
+        "india"
+      ],
+      "display": "India"
+    },
+    {
+      "question": "How many continents are there on Earth?",
+      "accepted": [
+        "7",
+        "seven"
+      ],
+      "display": "7"
+    },
+    {
+      "question": "Which is the longest river in the world?",
+      "accepted": [
+        "nile"
+      ],
+      "display": "Nile"
+    },
+    {
+      "question": "Which planet is closest to the Sun?",
+      "accepted": [
+        "mercury"
+      ],
+      "display": "Mercury"
+    }
+  ],
+  "Bollywood & Entertainment": [
+    {
+      "question": "Which Bollywood actor is called King Khan?",
+      "accepted": [
+        "shah rukh khan",
+        "srk"
+      ],
+      "display": "Shah Rukh Khan"
+    },
+    {
+      "question": "Which is the highest grossing Bollywood film of all time?",
+      "accepted": [
+        "dangal"
+      ],
+      "display": "Dangal"
+    },
+    {
+      "question": "Which actor played the role of Bajrangi in Bajrangi Bhaijaan?",
+      "accepted": [
+        "salman khan",
+        "salman"
+      ],
+      "display": "Salman Khan"
+    },
+    {
+      "question": "Which Bollywood movie features the song Jai Ho?",
+      "accepted": [
+        "slumdog millionaire"
+      ],
+      "display": "Slumdog Millionaire"
+    },
+    {
+      "question": "Who directed the movie 3 Idiots?",
+      "accepted": [
+        "rajkumar hirani"
+      ],
+      "display": "Rajkumar Hirani"
+    }
+  ],
+  "Cricket": [
+    {
+      "question": "Who has scored the most runs in international cricket?",
+      "accepted": [
+        "sachin tendulkar",
+        "sachin"
+      ],
+      "display": "Sachin Tendulkar"
+    },
+    {
+      "question": "How many players are there in a cricket team?",
+      "accepted": [
+        "11",
+        "eleven"
+      ],
+      "display": "11"
+    },
+    {
+      "question": "Which country has won the most Cricket World Cups?",
+      "accepted": [
+        "australia"
+      ],
+      "display": "Australia"
+    },
+    {
+      "question": "What is the maximum score possible in a single delivery in cricket?",
+      "accepted": [
+        "7",
+        "seven"
+      ],
+      "display": "7"
+    },
+    {
+      "question": "Who is known as Captain Cool in Indian cricket?",
+      "accepted": [
+        "ms dhoni",
+        "dhoni"
+      ],
+      "display": "MS Dhoni"
+    }
+  ],
+  "Tech & Computer Science": [
+    {
+      "question": "Who is the founder of Microsoft?",
+      "accepted": [
+        "bill gates"
+      ],
+      "display": "Bill Gates"
+    },
+    {
+      "question": "What does HTML stand for?",
+      "accepted": [
+        "hyper text markup language"
+      ],
+      "display": "Hyper Text Markup Language"
+    },
+    {
+      "question": "What does RAM stand for?",
+      "accepted": [
+        "random access memory"
+      ],
+      "display": "Random Access Memory"
+    },
+    {
+      "question": "Who created the Python programming language?",
+      "accepted": [
+        "guido van rossum",
+        "guido"
+      ],
+      "display": "Guido Van Rossum"
+    },
+    {
+      "question": "What does CPU stand for?",
+      "accepted": [
+        "central processing unit"
+      ],
+      "display": "Central Processing Unit"
+    }
+  ],
+  "Fun & Tricky": [
+    {
+      "question": "How many seconds are in one hour?",
+      "accepted": [
+        "3600"
+      ],
+      "display": "3600"
+    },
+    {
+      "question": "Which animal is known as the ship of the desert?",
+      "accepted": [
+        "camel"
+      ],
+      "display": "Camel"
+    },
+    {
+      "question": "What is the smallest country in the world?",
+      "accepted": [
+        "vatican city",
+        "vatican"
+      ],
+      "display": "Vatican City"
+    },
+    {
+      "question": "How many bones are in the human body?",
+      "accepted": [
+        "206"
+      ],
+      "display": "206"
+    },
+    {
+      "question": "Which is the fastest animal on land?",
+      "accepted": [
+        "cheetah"
+      ],
+      "display": "Cheetah"
+    }
+  ],
+  "India Special": [
+    {
+      "question": "What is the national animal of India?",
+      "accepted": [
+        "bengal tiger",
+        "tiger"
+      ],
+      "display": "Bengal Tiger"
+    },
+    {
+      "question": "How many states are there in India?",
+      "accepted": [
+        "28",
+        "twenty eight"
+      ],
+      "display": "28"
+    },
+    {
+      "question": "Who was the first Prime Minister of India?",
+      "accepted": [
+        "jawaharlal nehru",
+        "nehru"
+      ],
+      "display": "Jawaharlal Nehru"
+    },
+    {
+      "question": "What is the national flower of India?",
+      "accepted": [
+        "lotus"
+      ],
+      "display": "Lotus"
+    },
+    {
+      "question": "Which city is known as the Pink City of India?",
+      "accepted": [
+        "jaipur"
+      ],
+      "display": "Jaipur"
+    }
+  ]
+}
