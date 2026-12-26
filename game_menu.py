@@ -6,12 +6,6 @@ print("   WELCOME TO GAME SCREEN !!   ")
 
 print("----------X----------X----------")
 
-playing = input("Do you want to play? ")
-if playing.lower() != "yes":
-        quit()
-       
-print("----------X----------X----------")
-
 print("Choose a game option of your interest !!")
 
 while True:
